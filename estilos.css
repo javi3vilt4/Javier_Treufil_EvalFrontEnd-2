@@ -1,0 +1,67 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #eeeeee;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.contenedor {
+    background: white;
+    width: 500px;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+h1 { text-align: center; margin-bottom: 0; }
+.empresa { text-align: center; color: #555; margin-top: 5px; margin-bottom: 20px; }
+
+.campo { margin-bottom: 12px; }
+label { display: block; font-weight: bold; margin-bottom: 3px; }
+input { width: 100%; padding: 7px; border: 1px solid #bbb; border-radius: 3px; }
+
+.tabla-cabecera {
+    display: flex;
+    font-weight: bold;
+    border-bottom: 1px solid #333;
+    padding: 5px 0;
+    margin-top: 15px;
+}
+
+.fila {
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+    gap: 10px;
+}
+
+.t-criterio, .nombre-criterio { flex: 2; }
+.t-puntaje, .dato-puntaje { flex: 1; }
+.t-peso, .dato-peso { flex: 0.6; } 
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.mensaje-error { color: red; font-size: 13px; margin-top: 10px; white-space: pre-line; }
+
+.cuadro-resultado { margin-top: 25px; padding: 15px; border-radius: 5px; text-align: center; }
+.oculto { display: none; }
+
+
+.excelente { background-color: #4CAF50; color: white; }
+.bueno { background-color: #2196F3; color: white; }
+.regular { background-color: #FF9800; color: white; }
+.insuficiente { background-color: #f44336; color: white; }

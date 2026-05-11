@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Evaluación de Desempeño TechSolutions</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Evaluación de Desempeño</h1>
+        <p class="empresa">TechSolutions</p>
+
+        <form id="formEvaluacion">
+            <div class="campo">
+                <label>Colaborador:</label>
+                <input type="text" id="nombre" placeholder="Nombre completo">
+            </div>
+
+            <div class="campo">
+                <label>Cargo:</label>
+                <input type="text" id="cargo" placeholder="Puesto de trabajo">
+            </div>
+
+            <div class="tabla-cabecera">
+                <span class="t-criterio">Criterio</span>
+                <span class="t-puntaje">Puntaje</span>
+                <span class="t-peso">Peso %</span>
+            </div>
+
+            <div class="fila">
+                <span class="nombre-criterio">Responsabilidad</span>
+                <input type="number" class="dato-puntaje" step="0.1">
+                <input type="number" class="dato-peso">
+            </div>
+            <div class="fila">
+                <span class="nombre-criterio">Trabajo en Equipo</span>
+                <input type="number" class="dato-puntaje" step="0.1">
+                <input type="number" class="dato-peso">
+            </div>
+            <div class="fila">
+                <span class="nombre-criterio">Calidad de Trabajo</span>
+                <input type="number" class="dato-puntaje" step="0.1">
+                <input type="number" class="dato-peso">
+            </div>
+            <div class="fila">
+                <span class="nombre-criterio">Puntualidad</span>
+                <input type="number" class="dato-puntaje" step="0.1">
+                <input type="number" class="dato-peso">
+            </div>
+            <div class="fila">
+                <span class="nombre-criterio">Iniciativa</span>
+                <input type="number" class="dato-puntaje" step="0.1">
+                <input type="number" class="dato-peso">
+            </div>
+
+            <button type="button" id="btnCalcular">Calcular Nota</button>
+
+            <div id="errores" class="mensaje-error"></div>
+        </form>
+
+        <div id="resultado" class="cuadro-resultado oculto">
+            <h3>Resultado Final</h3>
+            <p><strong>Empleado:</strong> <span id="salida-nombre"></span></p>
+            <p><strong>Nota:</strong> <span id="salida-nota"></span></p>
+            <p><strong>Nivel:</strong> <span id="salida-categoria"></span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
